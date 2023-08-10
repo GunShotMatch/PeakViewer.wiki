@@ -1,1 +1,1 @@
-Welcome to the PeakViewer wiki!
+Welcome to the Peak Viewer wiki!
